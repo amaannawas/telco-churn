@@ -1,0 +1,23 @@
+{
+  "KNN": {
+    "n_neighbors": 41,
+    "p": 1,
+    "weights": "uniform",
+    "pca": "off",
+    "smote": "SMOTE"
+  },
+  "Logistic Regression": {
+    "alpha": 31.622776601683793,
+    "class_weight": "balanced",
+    "l1_ratio": 0.0
+  },
+  "Random Forest": {
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": 20,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5,
+    "min_samples_split": 2,
+    "n_estimators": 157
+  }
+}
