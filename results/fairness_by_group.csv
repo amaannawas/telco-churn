@@ -1,0 +1,6 @@
+attribute,group,customers,actual churn rate,predicted churn rate,recall,false positive rate,precision
+gender,Female,687,0.2809,0.3799,0.7565,0.2328,0.5594
+gender,Male,722,0.2507,0.3837,0.7845,0.2495,0.5126
+SeniorCitizen,Non-senior,1187,0.2325,0.3345,0.7283,0.2151,0.5063
+SeniorCitizen,Senior,222,0.4414,0.6351,0.8878,0.4355,0.617
+all,All customers,1409,0.2654,0.3818,0.7701,0.2415,0.5353
