@@ -1,0 +1,20 @@
+,RF Gini importance,RF Gini rank,RF permutation (PR-AUC drop),RF permutation rank,LR permutation (PR-AUC drop),LR permutation rank
+Contract,0.2614,1,0.1062,1,0.0287,4
+InternetService,0.1221,4,0.1036,2,0.0372,3
+tenure,0.1383,2,0.063,3,0.154,1
+TotalCharges,0.1222,3,0.0235,4,0.0,17
+MonthlyCharges,0.1112,5,0.0231,5,0.0376,2
+PaperlessBilling,0.0203,8,0.0088,6,0.0115,6
+PaymentMethod,0.0687,6,0.0058,7,0.0146,5
+MultipleLines,0.0117,13,0.0051,8,0.004,11
+OnlineSecurity,0.0166,9,0.0045,9,0.0087,8
+num_protection_services,0.033,7,0.0013,10,0.0,17
+PhoneService,0.0054,19,0.0009,11,0.0082,9
+Dependents,0.0112,14,0.0005,12,0.0048,10
+StreamingTV,0.012,12,0.0005,13,0.0001,16
+StreamingMovies,0.0152,10,0.0003,14,0.0003,15
+TechSupport,0.0133,11,0.0001,15,0.0093,7
+OnlineBackup,0.0105,16,-0.0,16,0.0026,12
+DeviceProtection,0.008,18,-0.0003,17,0.0007,14
+Partner,0.0109,15,-0.0004,18,-0.0002,19
+SeniorCitizen,0.0081,17,-0.0011,19,0.0022,13

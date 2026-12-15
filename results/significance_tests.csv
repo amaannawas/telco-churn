@@ -1,0 +1,8 @@
+,mean difference,95% CI low,95% CI high,t,p-value,significant (p < 0.05)
+Random Forest − KNN (F1),0.025,0.0138,0.0363,4.48,0.0,True
+Random Forest − Logistic Regression (F1),0.0025,-0.0087,0.0138,0.4543,0.6517,False
+Gradient Boosting − KNN (F1),0.0213,0.0083,0.0342,3.2944,0.0018,True
+Gradient Boosting − Logistic Regression (F1),-0.0012,-0.0132,0.0107,-0.2081,0.836,False
+Gradient Boosting − Random Forest (F1),-0.0038,-0.0117,0.0041,-0.9592,0.3422,False
+Random Forest − KNN (PR-AUC),0.0741,0.0575,0.0907,8.9449,0.0,True
+Random Forest − Logistic Regression (PR-AUC),0.0055,-0.0066,0.0176,0.908,0.3683,False

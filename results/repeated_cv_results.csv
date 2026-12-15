@@ -1,0 +1,5 @@
+,F1 mean,F1 std,PR-AUC mean,ROC-AUC mean,fit time (s)
+Random Forest,0.6352,0.014,0.6628,0.8471,2.7464
+Logistic Regression,0.6327,0.015,0.6573,0.8439,0.03
+Gradient Boosting,0.6314,0.0137,0.6568,0.8454,0.2474
+KNN,0.6102,0.0131,0.5887,0.8255,0.729

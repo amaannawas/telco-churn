@@ -1,6 +1,11 @@
-attribute,group,customers,actual churn rate,predicted churn rate,recall,false positive rate,precision
-gender,Female,687,0.2809,0.3799,0.7565,0.2328,0.5594
-gender,Male,722,0.2507,0.3837,0.7845,0.2495,0.5126
-SeniorCitizen,Non-senior,1187,0.2325,0.3345,0.7283,0.2151,0.5063
-SeniorCitizen,Senior,222,0.4414,0.6351,0.8878,0.4355,0.617
-all,All customers,1409,0.2654,0.3818,0.7701,0.2415,0.5353
+variant,attribute,group,customers,actual churn rate,flagged rate,recall (TPR),false positive rate,precision
+No mitigation,gender,Female,687.0,0.2809,0.3785,0.7409,0.2368,0.55
+No mitigation,gender,Male,722.0,0.2507,0.3684,0.7348,0.2458,0.5
+No mitigation,SeniorCitizen,Non-senior,1187.0,0.2325,0.3243,0.6957,0.2119,0.4987
+No mitigation,SeniorCitizen,Senior,222.0,0.4414,0.6351,0.8571,0.4597,0.5957
+No mitigation,all,All customers,1409.0,0.2654,0.3733,0.738,0.2415,0.5247
+Reweighing,gender,Female,687.0,0.2809,0.3668,0.7047,0.2348,0.5397
+Reweighing,gender,Male,722.0,0.2507,0.3587,0.7348,0.2329,0.5135
+Reweighing,SeniorCitizen,Non-senior,1187.0,0.2325,0.3387,0.7101,0.2261,0.4876
+Reweighing,SeniorCitizen,Senior,222.0,0.4414,0.491,0.7449,0.2903,0.6697
+Reweighing,all,All customers,1409.0,0.2654,0.3627,0.7193,0.2338,0.5264

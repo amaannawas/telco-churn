@@ -1,10 +1,11 @@
 {
   "KNN": {
-    "n_neighbors": 41,
+    "n_neighbors": 27,
     "p": 1,
     "weights": "uniform",
     "pca": "off",
-    "smote": "SMOTE"
+    "smote": "off",
+    "smotenc": "SMOTENC"
   },
   "Logistic Regression": {
     "alpha": 31.622776601683793,
@@ -13,11 +14,19 @@
   },
   "Random Forest": {
     "class_weight": "balanced",
-    "criterion": "gini",
-    "max_depth": 20,
+    "criterion": "entropy",
+    "max_depth": 12,
     "max_features": "sqrt",
-    "min_samples_leaf": 5,
-    "min_samples_split": 2,
-    "n_estimators": 157
+    "min_samples_leaf": 6,
+    "min_samples_split": 18,
+    "n_estimators": 426
+  },
+  "Gradient Boosting": {
+    "class_weight": "balanced",
+    "l2_regularization": 0.7759048401667639,
+    "learning_rate": 0.025985724173338116,
+    "max_iter": 84,
+    "max_leaf_nodes": 20,
+    "min_samples_leaf": 26
   }
 }

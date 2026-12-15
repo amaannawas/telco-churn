@@ -1,0 +1,5 @@
+,,equal opportunity gap (TPR),FPR gap,equalised odds gap,FPR ratio,F1
+No mitigation,gender,-0.0061,0.009,0.009,1.038,
+No mitigation,SeniorCitizen,0.1615,0.2478,0.2478,2.1698,0.6133
+Reweighing,gender,0.0301,-0.0019,0.0301,0.9918,
+Reweighing,SeniorCitizen,0.0348,0.0642,0.0642,1.2839,0.6079
